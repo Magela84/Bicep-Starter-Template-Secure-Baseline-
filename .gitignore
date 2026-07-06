@@ -1,0 +1,39 @@
+# ---- Terraform ----
+# Never commit state — it can contain secrets in plain text.
+*.tfstate
+*.tfstate.*
+# Local Terraform working directory and plugins.
+.terraform/
+.terraform.lock.hcl
+# Crash logs.
+crash.log
+crash.*.log
+# Variable files that may hold secrets (commit *.tf, not *.tfvars).
+*.tfvars
+*.tfvars.json
+# Saved plan output (binary, may contain sensitive values).
+*.tfplan
+override.tf
+override.tf.json
+*_override.tf
+*_override.tf.json
+
+# ---- Bicep ----
+# Compiled ARM JSON output (regenerated from .bicep on build).
+*.arm.json
+
+# ---- Secrets / credentials (never commit) ----
+*.pem
+*.key
+*.pfx
+.env
+.env.*
+secrets.json
+azureauth.json
+
+# ---- Editor / OS noise ----
+.vscode/
+.idea/
+Thumbs.db
+Desktop.ini
+.DS_Store
